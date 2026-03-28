@@ -1,0 +1,17 @@
+C:\Users\enesm\Desktop\reddit-cli-ai\RedditCli\bin\Debug\net8.0-windows\RedditCli.exe
+C:\Users\enesm\Desktop\reddit-cli-ai\RedditCli\bin\Debug\net8.0-windows\RedditCli.deps.json
+C:\Users\enesm\Desktop\reddit-cli-ai\RedditCli\bin\Debug\net8.0-windows\RedditCli.runtimeconfig.json
+C:\Users\enesm\Desktop\reddit-cli-ai\RedditCli\bin\Debug\net8.0-windows\RedditCli.dll
+C:\Users\enesm\Desktop\reddit-cli-ai\RedditCli\bin\Debug\net8.0-windows\RedditCli.pdb
+C:\Users\enesm\Desktop\reddit-cli-ai\RedditCli\bin\Debug\net8.0-windows\System.ServiceModel.Syndication.dll
+C:\Users\enesm\Desktop\reddit-cli-ai\RedditCli\obj\Debug\net8.0-windows\RedditCli.csproj.AssemblyReference.cache
+C:\Users\enesm\Desktop\reddit-cli-ai\RedditCli\obj\Debug\net8.0-windows\RedditCli.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\enesm\Desktop\reddit-cli-ai\RedditCli\obj\Debug\net8.0-windows\RedditCli.AssemblyInfoInputs.cache
+C:\Users\enesm\Desktop\reddit-cli-ai\RedditCli\obj\Debug\net8.0-windows\RedditCli.AssemblyInfo.cs
+C:\Users\enesm\Desktop\reddit-cli-ai\RedditCli\obj\Debug\net8.0-windows\RedditCli.csproj.CoreCompileInputs.cache
+C:\Users\enesm\Desktop\reddit-cli-ai\RedditCli\obj\Debug\net8.0-windows\RedditCli.csproj.Up2Date
+C:\Users\enesm\Desktop\reddit-cli-ai\RedditCli\obj\Debug\net8.0-windows\RedditCli.dll
+C:\Users\enesm\Desktop\reddit-cli-ai\RedditCli\obj\Debug\net8.0-windows\refint\RedditCli.dll
+C:\Users\enesm\Desktop\reddit-cli-ai\RedditCli\obj\Debug\net8.0-windows\RedditCli.pdb
+C:\Users\enesm\Desktop\reddit-cli-ai\RedditCli\obj\Debug\net8.0-windows\RedditCli.genruntimeconfig.cache
+C:\Users\enesm\Desktop\reddit-cli-ai\RedditCli\obj\Debug\net8.0-windows\ref\RedditCli.dll
